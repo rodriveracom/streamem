@@ -1,0 +1,14 @@
+{
+  "name": "@streamem/web-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "fastify": "^5"
+  }
+}

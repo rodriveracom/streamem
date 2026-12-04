@@ -1,0 +1,86 @@
+@import "tailwindcss";
+:root {
+  color-scheme: light;
+  background: #f6f3e9;
+  color: #242d28;
+  font-family: "Work Sans", system-ui, sans-serif;
+}
+body {
+  margin: 0;
+  padding-bottom: 5rem;
+}
+header {
+  padding-block: 1.5rem;
+  border-bottom: 2px solid #26332c;
+}
+.brand,
+h1,
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+.brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+.archive-label,
+.meta,
+small,
+.count {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+.intro {
+  padding: clamp(2.5rem, 8vw, 6rem) 0 2rem;
+}
+h1 {
+  font-size: clamp(2.8rem, 8vw, 6.2rem);
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+.intro p {
+  margin: 1rem 0 2rem;
+}
+label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 650;
+}
+input {
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid #586659;
+  border-radius: 4px;
+  background: #fffdf7;
+  font-size: 1.1rem;
+}
+input:focus-visible {
+  outline: 3px solid #226553;
+  outline-offset: 3px;
+}
+.count {
+  border-bottom: 2px solid #26332c;
+  padding: 0.8rem 0;
+}
+article {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #bdc1b3;
+}
+.meta {
+  display: flex;
+  justify-content: space-between;
+  color: #365d4e;
+}
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  line-height: 1.2;
+  margin: 0.5rem 0;
+}
+article p {
+  max-width: 64ch;
+}
+small {
+  display: block;
+  margin-top: 0.85rem;
+  color: #505b51;
+}
